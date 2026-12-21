@@ -15,11 +15,11 @@ import { statusTone } from './ListingCard'
 
 // Label positions on the illustrated map, in viewBox units (1000 × 700).
 const AREA_LABELS: Record<Area, { x: number; y: number }> = {
-  Parkhill: { x: 190, y: 120 },
-  'Old Town': { x: 445, y: 365 },
-  Harbourside: { x: 690, y: 330 },
-  Riverside: { x: 300, y: 650 },
-  Westcliff: { x: 95, y: 470 },
+  Greenway: { x: 190, y: 120 },
+  'Lantern Hill': { x: 445, y: 365 },
+  'Harbour Quarter': { x: 690, y: 330 },
+  Millbrook: { x: 300, y: 650 },
+  'North Shore': { x: 95, y: 470 },
 }
 
 /** Illustrated town map: paper, sea, river, park, roads and area names. */
@@ -70,7 +70,7 @@ function MapArt() {
         <path d="M0 300 C 200 290 420 260 620 300 S 820 380 870 360" strokeWidth="1" />
         <path d="M380 0 C 400 160 360 300 420 460 S 520 640 540 700" strokeWidth="1" />
       </g>
-      {/* Old Town lanes */}
+      {/* Lantern Hill lanes */}
       <g stroke="#e0d8cc" strokeWidth="3" strokeLinecap="round">
         <path d="M300 360 L 460 380" />
         <path d="M320 400 L 450 330" />
@@ -89,7 +89,7 @@ function MapArt() {
         The Sound
       </text>
       <text x="520" y="676" fontFamily="Cormorant Garamond, serif" fontStyle="italic" fontSize="18" fill="#6f8a97">
-        River Kings
+        River Sallow
       </text>
       {/* Compass */}
       <g transform="translate(60 640)">

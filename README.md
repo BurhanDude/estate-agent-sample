@@ -1,6 +1,6 @@
 # Estate agent
 
-A site for an independent estate agent, "Mara Lindqvist". The home page opens
+A site for an independent estate agent, "Nadia Okafor" of Saltmere. The home page opens
 on a full-screen hero: a slow Ken Burns crossfade between interior photos, a
 large serif name and a featured-home bar. Behind it is a complete site:
 
@@ -27,7 +27,8 @@ bun run typecheck
 
 - **`src/data.ts` holds every string, price, listing and photo.** Start there.
   - `SITE`: name, phone, email, office address and hours.
-  - `LISTINGS`: the homes for sale.
+  - `LISTINGS`: the homes for sale in Saltmere: Harbour Quarter, Lantern Hill,
+    Millbrook, Greenway and North Shore.
   - `SOLD`, `POSTS`, `TESTIMONIALS`, `STATS`, `BIO`: sold homes, journal posts, testimonials, stats and the About page copy.
   - `VALUATION`: the choices in the valuation form.
 - **Photos all sit behind one constant, `PHOTOS`, in `src/data.ts`.** The

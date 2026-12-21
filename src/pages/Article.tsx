@@ -106,7 +106,7 @@ export function Article() {
               <p className="font-display text-2xl">{SITE.name}</p>
               <p className="mt-1 text-[15px] text-muted">{BIO.paragraphs[0].split('.')[0]}.</p>
               <ArrowLink to="/about" rule={false} className="mt-1 text-sm">
-                More about Mara
+                More about Nadia
               </ArrowLink>
             </div>
           </aside>

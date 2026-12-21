@@ -3,13 +3,13 @@
 // and every page picks it up.
 
 export const SITE = {
-  name: 'Mara Lindqvist',
+  name: 'Nadia Okafor',
   role: 'Estate Agent',
-  tagline: 'Independent estate agent for considered homes by the harbour, the old town and the river.',
-  phone: '01632 960 418',
-  phoneHref: 'tel:+441632960418',
-  email: 'hello@maralindqvist.co.uk',
-  office: ['3 Ropewalk Yard', 'Harbourside', 'Kingsport KP1 4QE'],
+  tagline: 'Independent estate agent for considered homes by the harbour, Lantern Hill and the river.',
+  phone: '01392 960 271',
+  phoneHref: 'tel:+441392960271',
+  email: 'hello@nadiaokafor.co.uk',
+  office: ['7 Cooper’s Lane', 'Harbour Quarter', 'Saltmere SM1 6RT'],
   hours: [
     ['Monday – Friday', '9:00 – 18:00'],
     ['Saturday', '10:00 – 16:00'],
@@ -51,7 +51,7 @@ export const PHOTOS = {
   candle: { src: '/images/candle.jpg', alt: 'Amber glass candle' },
   carafe: { src: '/images/carafe.jpg', alt: 'Cream ceramic carafe' },
   mugs: { src: '/images/mugs.jpg', alt: 'Two speckled stoneware mugs' },
-  portrait: { src: '/images/portrait.jpg', alt: 'Mara Lindqvist in the office at Ropewalk Yard' },
+  portrait: { src: '/images/portrait.jpg', alt: 'Nadia Okafor in the office on Cooper’s Lane' },
 } as const
 export type PhotoKey = keyof typeof PHOTOS
 
@@ -61,7 +61,7 @@ export const HERO_SLIDES: PhotoKey[] = ['hall', 'dining', 'nook', 'living']
 // ---------------------------------------------------------------------------
 // Listings
 
-export const AREAS = ['Harbourside', 'Old Town', 'Riverside', 'Parkhill', 'Westcliff'] as const
+export const AREAS = ['Harbour Quarter', 'Lantern Hill', 'Millbrook', 'Greenway', 'North Shore'] as const
 export type Area = (typeof AREAS)[number]
 
 export type PlanKind = 'flat' | 'house' | 'cottage'
@@ -94,10 +94,10 @@ export type Listing = {
 
 export const LISTINGS: Listing[] = [
   {
-    slug: '14-quay-street',
-    address: '14 Quay Street',
-    area: 'Harbourside',
-    postcode: 'KP1 2HD',
+    slug: '14-cobbler-lane',
+    address: '14 Cobbler Lane',
+    area: 'Harbour Quarter',
+    postcode: 'SM1 2HD',
     price: 640000,
     status: 'New',
     type: 'Townhouse',
@@ -112,7 +112,7 @@ export const LISTINGS: Listing[] = [
     photos: ['dining', 'living', 'kitchen', 'bedroom', 'townhouse', 'nook'],
     summary: 'A light-filled Georgian townhouse two streets from the water, with an open dining room under oak beams.',
     description: [
-      'Number 14 sits on the quiet, cobbled end of Quay Street, a short walk from the harbour wall and the ferry. Behind the brick front is a house that has been opened up with real care: the ground floor runs front to back as one room, with oak beams, wide boards and full-height glazing to the garden.',
+      'Number 14 sits on the quiet, cobbled end of Cobbler Lane, a short walk from the harbour wall and the ferry. Behind the brick front is a house that has been opened up with real care: the ground floor runs front to back as one room, with oak beams, wide boards and full-height glazing to the garden.',
       'The kitchen is built around a deep island in ink-blue lacquer, with a larder, a boot room and a cloakroom off the hall. Upstairs, the main bedroom spans the width of the house with a dressing area and a shower room; two further bedrooms share a family bathroom with a cast-iron bath.',
       'Outside, a walled garden faces south-west and catches the evening sun. Residents’ parking is available on the street.',
     ],
@@ -122,10 +122,10 @@ export const LISTINGS: Listing[] = [
     featured: true,
   },
   {
-    slug: 'the-sail-loft',
-    address: 'The Sail Loft, Ropewalk',
-    area: 'Harbourside',
-    postcode: 'KP1 4QF',
+    slug: 'the-net-loft',
+    address: 'The Net Loft, Cooper’s Wharf',
+    area: 'Harbour Quarter',
+    postcode: 'SM1 4QF',
     price: 485000,
     status: 'For sale',
     type: 'Apartment',
@@ -138,9 +138,9 @@ export const LISTINGS: Listing[] = [
     councilTax: 'D',
     listed: '2026-10-21',
     photos: ['hall', 'living', 'kitchen', 'bedroom'],
-    summary: 'A converted sail loft with vaulted ceilings and a balcony over the marina.',
+    summary: 'A converted net loft with vaulted ceilings and a balcony over the marina.',
     description: [
-      'The Sail Loft occupies the top floor of a listed Victorian warehouse on Ropewalk. Original iron columns and a vaulted timber ceiling frame a single long living space with a balcony over the marina.',
+      'The Net Loft occupies the top floor of a listed Victorian warehouse on Cooper’s Wharf. Original iron columns and a vaulted timber ceiling frame a single long living space with a balcony over the marina.',
       'Both bedrooms have their own bathrooms, and a secure bike store and allocated parking space sit in the courtyard below.',
     ],
     features: ['Vaulted timber ceilings', 'Balcony over the marina', 'Two en-suite bedrooms', 'Allocated parking'],
@@ -148,10 +148,10 @@ export const LISTINGS: Listing[] = [
     map: { x: 72, y: 66 },
   },
   {
-    slug: '7-chapel-row',
-    address: '7 Chapel Row',
-    area: 'Old Town',
-    postcode: 'KP2 1AB',
+    slug: '7-lantern-row',
+    address: '7 Lantern Row',
+    area: 'Lantern Hill',
+    postcode: 'SM2 1AB',
     price: 375000,
     status: 'For sale',
     type: 'Cottage',
@@ -166,7 +166,7 @@ export const LISTINGS: Listing[] = [
     photos: ['nook', 'livingDusk', 'table', 'bedroom'],
     summary: 'A whitewashed fisherman’s cottage with a wood burner and a courtyard garden.',
     description: [
-      'Tucked behind the church on one of the Old Town’s prettiest lanes, 7 Chapel Row is a two-bedroom cottage with thick walls, deep window seats and a wood burner in the sitting room.',
+      'Tucked behind the church on one of Lantern Hill’s prettiest lanes, 7 Lantern Row is a two-bedroom cottage with thick walls, deep window seats and a wood burner in the sitting room.',
       'The kitchen opens to a sheltered courtyard planted with fig and rosemary. The high street, the bakery and the station are all within five minutes on foot.',
     ],
     features: ['Wood burner', 'Courtyard garden', 'Window seats', 'Five minutes to the station'],
@@ -174,10 +174,10 @@ export const LISTINGS: Listing[] = [
     map: { x: 40, y: 40 },
   },
   {
-    slug: 'linden-house',
-    address: 'Linden House, Orchard Lane',
-    area: 'Parkhill',
-    postcode: 'KP4 7LN',
+    slug: 'hawthorn-house',
+    address: 'Hawthorn House, Meadow Lane',
+    area: 'Greenway',
+    postcode: 'SM4 7LN',
     price: 1150000,
     status: 'For sale',
     type: 'Detached',
@@ -192,7 +192,7 @@ export const LISTINGS: Listing[] = [
     photos: ['villa', 'diningWarm', 'living', 'kitchen', 'bedroom', 'hall'],
     summary: 'An Edwardian family house on a third of an acre, backing onto the park.',
     description: [
-      'Linden House stands well back from Orchard Lane behind a lawn and a pair of lime trees. Built in 1908, it keeps its proportions, fireplaces and stained glass while the back of the house has been rebuilt around a kitchen and garden room.',
+      'Hawthorn House stands well back from Meadow Lane behind a lawn and a pair of lime trees. Built in 1908, it keeps its proportions, fireplaces and stained glass while the back of the house has been rebuilt around a kitchen and garden room.',
       'Five bedrooms and three bathrooms are arranged over two floors, with a study and a cinema room on the ground floor. The garden runs down to a gate onto the park.',
     ],
     features: ['A third of an acre', 'Private gate onto the park', 'Garden room and kitchen', 'Study and cinema room', 'Double garage'],
@@ -200,10 +200,10 @@ export const LISTINGS: Listing[] = [
     map: { x: 22, y: 24 },
   },
   {
-    slug: 'flat-4-river-house',
-    address: 'Flat 4, River House',
-    area: 'Riverside',
-    postcode: 'KP3 9RT',
+    slug: 'flat-6-weir-house',
+    address: 'Flat 6, Weir House',
+    area: 'Millbrook',
+    postcode: 'SM3 9RT',
     price: 295000,
     status: 'Under offer',
     type: 'Apartment',
@@ -225,10 +225,10 @@ export const LISTINGS: Listing[] = [
     map: { x: 52, y: 78 },
   },
   {
-    slug: '22-albion-terrace',
-    address: '22 Albion Terrace',
-    area: 'Westcliff',
-    postcode: 'KP5 2AT',
+    slug: '22-beacon-terrace',
+    address: '22 Beacon Terrace',
+    area: 'North Shore',
+    postcode: 'SM5 2AT',
     price: 720000,
     status: 'For sale',
     type: 'Semi-detached',
@@ -243,17 +243,17 @@ export const LISTINGS: Listing[] = [
     photos: ['facadeDusk', 'living', 'dining', 'kitchen', 'bedroom'],
     summary: 'A Victorian semi on the clifftop with a sea view from three floors.',
     description: [
-      'Albion Terrace runs along the top of Westcliff with nothing between it and the sea. Number 22 is a tall Victorian semi with bay windows on three floors, a large kitchen and dining room and a garden with a studio.',
+      'Beacon Terrace runs along the top of North Shore with nothing between it and the sea. Number 22 is a tall Victorian semi with bay windows on three floors, a large kitchen and dining room and a garden with a studio.',
     ],
     features: ['Sea view from three floors', 'Garden studio', 'Original bay windows', 'Off-street parking'],
     plan: 'house',
     map: { x: 12, y: 62 },
   },
   {
-    slug: 'the-penthouse-harbour-point',
-    address: 'The Penthouse, Harbour Point',
-    area: 'Harbourside',
-    postcode: 'KP1 1HP',
+    slug: 'penthouse-saltmere-point',
+    address: 'The Penthouse, Saltmere Point',
+    area: 'Harbour Quarter',
+    postcode: 'SM1 1HP',
     price: 1450000,
     status: 'For sale',
     type: 'Penthouse',
@@ -268,17 +268,17 @@ export const LISTINGS: Listing[] = [
     photos: ['diningWarm', 'hall', 'living', 'bedroom', 'kitchen'],
     summary: 'A full-floor penthouse with a wraparound terrace over the harbour mouth.',
     description: [
-      'The whole top floor of Harbour Point, with glass on three sides and a wraparound terrace looking out over the harbour mouth and the lighthouse. The living space is a single 60-foot room; three bedrooms each have their own bathroom.',
+      'The whole top floor of Saltmere Point, with glass on three sides and a wraparound terrace looking out over the harbour mouth and the lighthouse. The living space is a single 60-foot room; three bedrooms each have their own bathroom.',
     ],
     features: ['Wraparound terrace', '60-foot living room', 'Three en-suite bedrooms', 'Two parking spaces'],
     plan: 'flat',
     map: { x: 82, y: 50 },
   },
   {
-    slug: '3-mill-lane',
-    address: '3 Mill Lane',
-    area: 'Riverside',
-    postcode: 'KP3 4ML',
+    slug: '5-weir-lane',
+    address: '5 Weir Lane',
+    area: 'Millbrook',
+    postcode: 'SM3 4WL',
     price: 525000,
     status: 'For sale',
     type: 'Townhouse',
@@ -300,10 +300,10 @@ export const LISTINGS: Listing[] = [
     map: { x: 38, y: 72 },
   },
   {
-    slug: 'the-old-school-house',
-    address: 'The Old School House',
-    area: 'Old Town',
-    postcode: 'KP2 3SH',
+    slug: 'the-old-print-works',
+    address: 'The Old Print Works',
+    area: 'Lantern Hill',
+    postcode: 'SM2 3SH',
     price: 865000,
     status: 'New',
     type: 'Detached',
@@ -316,19 +316,19 @@ export const LISTINGS: Listing[] = [
     councilTax: 'F',
     listed: '2026-11-08',
     photos: ['living', 'villa', 'nook', 'hall', 'bedroom'],
-    summary: 'A converted Victorian schoolhouse with a double-height hall.',
+    summary: 'A converted Victorian print works with a double-height hall.',
     description: [
-      'The town’s first schoolhouse, converted in 2015 into a four-bedroom house. The old schoolroom is now a double-height living hall with a gallery library above.',
+      'The town’s first print works, converted in 2015 into a four-bedroom house. The old press room is now a double-height living hall with a gallery library above.',
     ],
     features: ['Double-height living hall', 'Gallery library', 'Walled garden', 'Grade II listed'],
     plan: 'house',
     map: { x: 32, y: 48 },
   },
   {
-    slug: '11-park-crescent',
-    address: '11 Park Crescent',
-    area: 'Parkhill',
-    postcode: 'KP4 2PC',
+    slug: '8-greenway-close',
+    address: '8 Greenway Close',
+    area: 'Greenway',
+    postcode: 'SM4 2GC',
     price: 560000,
     status: 'For sale',
     type: 'Semi-detached',
@@ -341,7 +341,7 @@ export const LISTINGS: Listing[] = [
     councilTax: 'E',
     listed: '2026-10-15',
     photos: ['townhouse', 'living', 'table', 'bedroom'],
-    summary: 'A 1930s semi on the crescent, a minute from the park gates and the primary school.',
+    summary: 'A 1930s semi on a quiet close, a minute from the park gates and the primary school.',
     description: [
       'A well-kept 1930s house with its original leaded windows, a through living room and a long garden. There is room to extend into the loft and to the side, subject to the usual consents.',
     ],
@@ -370,31 +370,31 @@ export type Sale = {
 }
 
 export const SOLD: Sale[] = [
-  { address: '9 Anchor Steps', area: 'Harbourside', asking: 595000, achieved: 612500, days: 11, date: '2026-10-14', photo: 'livingDusk', note: 'Four offers after the first open day' },
-  { address: 'Flat 2, Custom House', area: 'Harbourside', asking: 340000, achieved: 340000, days: 23, date: '2026-09-30', photo: 'kitchen', note: 'Sold to a cash buyer from the waiting list' },
-  { address: 'Rose Cottage, Well Lane', area: 'Old Town', asking: 410000, achieved: 425000, days: 9, date: '2026-09-12', photo: 'nook', note: 'Agreed before it reached the portals' },
-  { address: '31 Elm Avenue', area: 'Parkhill', asking: 780000, achieved: 765000, days: 34, date: '2026-08-28', photo: 'villa', note: 'Re-priced with the seller in week three' },
-  { address: '5 The Strand', area: 'Westcliff', asking: 920000, achieved: 951000, days: 16, date: '2026-07-19', photo: 'facadeDusk', note: 'Best and final, six bidders' },
-  { address: '18 Weir Road', area: 'Riverside', asking: 455000, achieved: 460000, days: 19, date: '2026-07-02', photo: 'diningWarm', note: 'Chain of three held together to completion' },
+  { address: '4 Beacon Steps', area: 'Harbour Quarter', asking: 595000, achieved: 612500, days: 11, date: '2026-10-14', photo: 'livingDusk', note: 'Four offers after the first open day' },
+  { address: 'Flat 1, Pilot House', area: 'Harbour Quarter', asking: 340000, achieved: 340000, days: 23, date: '2026-09-30', photo: 'kitchen', note: 'Sold to a cash buyer from the waiting list' },
+  { address: 'Ivy Cottage, Well Lane', area: 'Lantern Hill', asking: 410000, achieved: 425000, days: 9, date: '2026-09-12', photo: 'nook', note: 'Agreed before it reached the portals' },
+  { address: '23 Alder Avenue', area: 'Greenway', asking: 780000, achieved: 765000, days: 34, date: '2026-08-28', photo: 'villa', note: 'Re-priced with the seller in week three' },
+  { address: '7 North Shore Drive', area: 'North Shore', asking: 920000, achieved: 951000, days: 16, date: '2026-07-19', photo: 'facadeDusk', note: 'Best and final, six bidders' },
+  { address: '26 Weir Road', area: 'Millbrook', asking: 455000, achieved: 460000, days: 19, date: '2026-07-02', photo: 'diningWarm', note: 'Chain of three held together to completion' },
 ]
 
 // ---------------------------------------------------------------------------
 // About
 
 export const BIO = {
-  heading: 'Twelve years selling the homes of one small harbour town.',
+  heading: 'Eleven years selling the homes of one small harbour town.',
   paragraphs: [
-    'I grew up above my parents’ chandlery on Quay Street and came back in 2014 after eight years with a London agency. I opened the office at Ropewalk Yard because I wanted to sell fewer homes, better: one agent from the first visit to the day the keys change hands.',
+    'I grew up on Lantern Hill above my parents’ print shop and came back in 2015 after eight years with a London agency. I opened the office on Cooper’s Lane because I wanted to sell fewer homes, better: one agent from the first visit to the day the keys change hands.',
     'Every home I take on is photographed properly, measured properly and described the way you would describe it to a friend. I accompany every viewing myself and I will tell you honestly what I think it is worth, even when that is less than you hoped.',
   ],
-  signature: 'Mara',
+  signature: 'Nadia',
 }
 
 export const STATS = [
-  { value: '412', label: 'Homes sold since 2014' },
-  { value: '101.6%', label: 'Average of asking price achieved' },
-  { value: '18 days', label: 'Median time to agree a sale' },
-  { value: '4.9', label: 'Average rating from 236 reviews' },
+  { value: '348', label: 'Homes sold since 2015' },
+  { value: '102.4%', label: 'Average of asking price achieved' },
+  { value: '16 days', label: 'Median time to agree a sale' },
+  { value: '4.8', label: 'Average rating from 198 reviews' },
 ]
 
 export const PRINCIPLES = [
@@ -405,10 +405,10 @@ export const PRINCIPLES = [
 
 export type Testimonial = { quote: string; name: string; detail: string }
 export const TESTIMONIALS: Testimonial[] = [
-  { quote: 'Mara priced our house exactly where it sold and talked us out of a mistake on the second offer. Calm, straight, and always at the end of the phone.', name: 'Helen & Tom Ashby', detail: 'Sold in Old Town, 2026' },
-  { quote: 'We were buying from abroad. Mara walked us round on video, measured the alcoves for our dresser and went back twice for the survey.', name: 'Sanne de Vries', detail: 'Bought in Harbourside, 2025' },
-  { quote: 'The photographs and the floor plan were better than anything else on the market. We had nine viewings in the first weekend.', name: 'Rob Calder', detail: 'Sold in Westcliff, 2026' },
-  { quote: 'She held a chain of three together through a difficult survey. I would not use anyone else.', name: 'Priya Nair', detail: 'Sold in Riverside, 2025' },
+  { quote: 'Nadia priced our house exactly where it sold and talked us out of a mistake on the second offer. Calm, straight, and always at the end of the phone.', name: 'Ruth & Daniel Mercer', detail: 'Sold in Lantern Hill, 2026' },
+  { quote: 'We were buying from abroad. Nadia walked us round on video, measured the alcoves for our dresser and went back twice for the survey.', name: 'Marek Kowalski', detail: 'Bought in Harbour Quarter, 2025' },
+  { quote: 'The photographs and the floor plan were better than anything else on the market. We had nine viewings in the first weekend.', name: 'Amara Eze', detail: 'Sold in North Shore, 2026' },
+  { quote: 'She held a chain of three together through a difficult survey. I would not use anyone else.', name: 'Colin & Sue Hadfield', detail: 'Sold in Millbrook, 2025' },
 ]
 
 // ---------------------------------------------------------------------------
@@ -446,8 +446,8 @@ export const POSTS: Post[] = [
     ],
   },
   {
-    slug: 'kingsport-market-autumn-2026',
-    title: 'The Kingsport market this autumn',
+    slug: 'saltmere-market-autumn-2026',
+    title: 'The Saltmere market this autumn',
     excerpt: 'Prices held, stock rose and the best-presented homes still went in a fortnight. What the numbers say, area by area.',
     category: 'Market',
     date: '2026-10-21',
@@ -455,23 +455,23 @@ export const POSTS: Post[] = [
     photo: 'hall',
     body: [
       { type: 'p', text: 'Across the town, the average achieved price in September and October was 1.4% above the same months last year, while the number of homes for sale rose by about a fifth.' },
-      { type: 'h2', text: 'Harbourside' },
+      { type: 'h2', text: 'Harbour Quarter' },
       { type: 'p', text: 'Still the quickest area to sell in: our median here was eleven days. Houses with outside space outperformed apartments.' },
-      { type: 'h2', text: 'Parkhill and Westcliff' },
+      { type: 'h2', text: 'Greenway and North Shore' },
       { type: 'p', text: 'Family houses took longer, around five weeks, with buyers more sensitive to price. Homes priced correctly from day one sold for more than those reduced later.' },
       { type: 'quote', text: 'The first fortnight is when a home has the most attention it will ever have. Pricing for it matters more than ever.' },
     ],
   },
   {
-    slug: 'buying-your-first-home-in-the-old-town',
-    title: 'Buying your first home in the Old Town',
+    slug: 'buying-your-first-home-on-lantern-hill',
+    title: 'Buying your first home on Lantern Hill',
     excerpt: 'Listed buildings, flying freeholds and damp surveys: a plain-English guide to the questions worth asking.',
     category: 'Buying',
     date: '2026-10-02',
     minutes: 7,
     photo: 'nook',
     body: [
-      { type: 'p', text: 'The Old Town has some of the most characterful small homes on the coast, and some of the most complicated. Most of the surprises come from three places.' },
+      { type: 'p', text: 'Lantern Hill has some of the most characterful small homes on the coast, and some of the most complicated. Most of the surprises come from three places.' },
       { type: 'list', items: ['Listed status: ask what consents exist for past alterations.', 'Flying freeholds: common in the lanes and fine with the right indemnity.', 'Damp: old walls breathe; a building survey beats a basic report.'] },
       { type: 'p', text: 'None of these should put you off. They should shape your survey and your conversation with your solicitor.' },
     ],
@@ -485,7 +485,7 @@ export const POSTS: Post[] = [
     minutes: 4,
     photo: 'table',
     body: [
-      { type: 'p', text: 'If you are thinking of moving to Riverside, walk this path first, ideally on a Saturday morning.' },
+      { type: 'p', text: 'If you are thinking of moving to Millbrook, walk this path first, ideally on a Saturday morning.' },
       { type: 'p', text: 'Start at the mill race and follow the water past the allotments and the rowing club. Stop at Weir Café for a flat white, then pick up a loaf at Ferry Bakery before you reach the harbour wall.' },
     ],
   },

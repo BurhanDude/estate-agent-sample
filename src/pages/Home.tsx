@@ -32,12 +32,12 @@ export function Home() {
       {/* Intro */}
       <section className="container-page grid gap-10 py-24 md:grid-cols-12 md:py-32">
         <Reveal className="md:col-span-4">
-          <p className="eyebrow text-brass">Independent · Kingsport</p>
+          <p className="eyebrow text-brass">Independent · Saltmere</p>
         </Reveal>
         <Reveal className="md:col-span-8" delay={0.08}>
           <p className="font-display text-[2rem] leading-[1.15] text-balance sm:text-[2.6rem]">{BIO.heading} One agent, from the first visit to the day the keys change hands.</p>
           <div className="mt-10 flex flex-wrap gap-x-8 gap-y-4">
-            <ArrowLink to="/about">About Mara</ArrowLink>
+            <ArrowLink to="/about">About Nadia</ArrowLink>
             <ArrowLink to="/valuation">Book a valuation</ArrowLink>
           </div>
         </Reveal>
@@ -139,7 +139,7 @@ export function Home() {
               Book a valuation
             </ButtonLink>
             <ButtonLink to="/contact" variant="outline-light" size="lg">
-              Talk to Mara
+              Talk to Nadia
             </ButtonLink>
           </div>
         </div>

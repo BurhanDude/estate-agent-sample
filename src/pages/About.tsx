@@ -102,7 +102,7 @@ export function About() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
         >
-          <p className="eyebrow mb-4 text-brass">About Mara</p>
+          <p className="eyebrow mb-4 text-brass">About Nadia</p>
           <h1 className="font-display text-[2.75rem] text-balance sm:text-6xl md:text-[4.25rem]">{BIO.heading}</h1>
           <div className="mt-8 max-w-xl space-y-5 text-[17px] leading-relaxed text-pretty text-ink-2">
             {BIO.paragraphs.map((p) => (

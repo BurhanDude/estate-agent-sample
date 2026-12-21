@@ -5,7 +5,7 @@ import { NewsletterForm } from './NewsletterForm'
 
 const COLUMNS = [
   { title: 'Homes', links: [{ label: 'For sale', to: '/homes' }, { label: 'Recently sold', to: '/sold' }, { label: 'Saved homes', to: '/saved' }, { label: 'Compare', to: '/compare' }] },
-  { title: 'Selling', links: [{ label: 'Book a valuation', to: '/valuation' }, { label: 'About Mara', to: '/about' }, { label: 'Journal', to: '/blog' }] },
+  { title: 'Selling', links: [{ label: 'Book a valuation', to: '/valuation' }, { label: 'About Nadia', to: '/about' }, { label: 'Journal', to: '/blog' }] },
   { title: 'Office', links: [{ label: 'Contact', to: '/contact' }, { label: 'Style guide', to: '/styleguide' }] },
 ]
 

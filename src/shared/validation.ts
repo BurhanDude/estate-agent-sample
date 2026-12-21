@@ -53,7 +53,7 @@ export function validateValuationStep(step: number, input: Record<string, unknow
   const errors: FieldErrors = {}
   if (step === 0) {
     if (str(input.address).length < 4) errors.address = 'Enter the first line of the address.'
-    if (!POSTCODE.test(str(input.postcode))) errors.postcode = 'Enter a valid UK postcode, e.g. KP1 2HD.'
+    if (!POSTCODE.test(str(input.postcode))) errors.postcode = 'Enter a valid UK postcode, e.g. SM1 2HD.'
   }
   if (step === 1) {
     if (!str(input.propertyType)) errors.propertyType = 'Choose a property type.'

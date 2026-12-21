@@ -9,7 +9,7 @@ import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 function OfficeMap() {
   return (
-    <svg viewBox="0 0 400 220" role="img" aria-label="Map of Ropewalk Yard, between Quay Street and the harbour" className="h-auto w-full rounded-[var(--radius-sm)]">
+    <svg viewBox="0 0 400 220" role="img" aria-label="Map of Cooper’s Lane, between Cobbler Lane and the harbour" className="h-auto w-full rounded-[var(--radius-sm)]">
       <rect width="400" height="220" fill="#ebe4d9" />
       <path d="M0 165 C 90 150 160 190 260 170 S 380 150 400 158 L 400 220 L 0 220 Z" fill="#c9d6dc" />
       <path d="M0 175 C 90 160 160 200 260 180 S 380 160 400 168" fill="none" stroke="#b3c4cc" strokeWidth="2" />
@@ -26,9 +26,9 @@ function OfficeMap() {
         <rect x="195" y="15" width="80" height="45" />
         <rect x="320" y="15" width="70" height="55" />
       </g>
-      <text x="40" y="66" fontSize="10" fill="#665f56" fontFamily="DM Sans, sans-serif" letterSpacing="1.5">QUAY STREET</text>
+      <text x="40" y="66" fontSize="10" fill="#665f56" fontFamily="DM Sans, sans-serif" letterSpacing="1.5">COBBLER LANE</text>
       <text x="300" y="200" fontSize="10" fill="#4f6370" fontFamily="DM Sans, sans-serif" letterSpacing="1.5">HARBOUR</text>
-      <text x="182" y="137" fontSize="9" fill="#665f56" fontFamily="DM Sans, sans-serif" transform="rotate(-82 182 137)" letterSpacing="1.2">ROPEWALK</text>
+      <text x="182" y="137" fontSize="9" fill="#665f56" fontFamily="DM Sans, sans-serif" transform="rotate(-82 182 137)" letterSpacing="1.2">COOPER’S LANE</text>
       <circle cx="236" cy="96" r="18" fill="#1b1916" opacity="0.12" />
       <circle cx="236" cy="96" r="7" fill="#1b1916" />
       <circle cx="236" cy="96" r="2.5" fill="#f5f1eb" />
@@ -40,7 +40,7 @@ export function Contact() {
   useDocumentTitle('Contact')
   return (
     <>
-      <PageHeader eyebrow="Contact" title="Come and see me at Ropewalk Yard." lead="Ask about a home, book a viewing or a valuation, or just say hello. I reply to every message within one working day." />
+      <PageHeader eyebrow="Contact" title="Come and see me on Cooper’s Lane." lead="Ask about a home, book a viewing or a valuation, or just say hello. I reply to every message within one working day." />
       <div className="container-page grid gap-14 pb-24 lg:grid-cols-12">
         <Reveal className="lg:col-span-7">
           <h2 className="sr-only">Send a message</h2>

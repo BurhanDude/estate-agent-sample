@@ -64,11 +64,11 @@ function contrast(a: string, b: string) {
 }
 
 const DISPLAY_SIZES = [
-  { label: 'Hero name', size: 'clamp(3.4rem, 1.6rem + 5.6vw, 6.3rem)', cls: 'text-[clamp(2.6rem,1.6rem+4vw,6.3rem)] font-semibold tracking-[0.04em] uppercase', sample: 'Mara' },
+  { label: 'Hero name', size: 'clamp(3.4rem, 1.6rem + 5.6vw, 6.3rem)', cls: 'text-[clamp(2.6rem,1.6rem+4vw,6.3rem)] font-semibold tracking-[0.04em] uppercase', sample: 'Nadia' },
   { label: 'Page title', size: '4.5rem / 72px', cls: 'text-[2.75rem] sm:text-6xl md:text-[4.5rem]', sample: 'Homes for sale' },
   { label: 'Section title', size: '3.5rem / 56px', cls: 'text-[2.5rem] sm:text-5xl md:text-[3.5rem]', sample: 'Newly listed' },
   { label: 'Statement', size: '2.5rem / 40px', cls: 'text-[2rem] sm:text-[2.5rem]', sample: 'One agent, start to finish.' },
-  { label: 'Card title', size: '1.65rem / 26px', cls: 'text-[1.65rem]', sample: '14 Quay Street' },
+  { label: 'Card title', size: '1.65rem / 26px', cls: 'text-[1.65rem]', sample: '14 Cobbler Lane' },
 ]
 const SANS_SIZES = [
   { size: '18px', cls: 'text-[18px]', use: 'Nav links' },
@@ -781,7 +781,7 @@ function HeadingsSection() {
       <div className="grid gap-8 md:grid-cols-2">
         <Specimen name="<ArrowLink to tone='ink' rule />" note="Secondary navigation. The arrow nudges on hover.">
           <div className="flex flex-wrap gap-8">
-            <ArrowLink to="/about">About Mara</ArrowLink>
+            <ArrowLink to="/about">About Nadia</ArrowLink>
             <ArrowLink to="/sold" rule={false}>
               Without rule
             </ArrowLink>
@@ -789,7 +789,7 @@ function HeadingsSection() {
         </Specimen>
         <Specimen name="<ArrowLink tone='light' />" note="On photos and ink bands, like the hero's featured bar." dark>
           <ArrowLink to="/homes/14-quay-street" tone="light">
-            Featured · 14 Quay Street
+            Featured · 14 Cobbler Lane
           </ArrowLink>
         </Specimen>
       </div>
